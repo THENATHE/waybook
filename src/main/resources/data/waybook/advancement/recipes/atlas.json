@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:map",
+              "minecraft:filled_map"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "waybook:atlas"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_map"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "waybook:atlas"
+    ]
+  }
+}

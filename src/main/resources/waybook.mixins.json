@@ -1,0 +1,13 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.thenathe.waybook.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "mixins": [
+        "AbstractContainerMenuMixin",
+        "PlayerMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

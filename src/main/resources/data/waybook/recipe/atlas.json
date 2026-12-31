@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:map",
+    "#waybook:atlas_binding"
+  ],
+  "result": {
+    "id": "waybook:atlas"
+  }
+}

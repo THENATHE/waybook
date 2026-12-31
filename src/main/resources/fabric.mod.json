@@ -1,0 +1,28 @@
+{
+    "schemaVersion": 1,
+    "id": "waybook",
+    "version": "${version}",
+    "name": "Waybook",
+    "description": "One atlas for all your maps. It maps where you go at every scale, keeps your maps, shows a world map and a minimap, and prints real maps for item frames.",
+    "authors": ["THENATHE"],
+    "contact": {
+        "homepage": "https://github.com/THENATHE/waybook",
+        "sources": "https://github.com/THENATHE/waybook",
+        "issues": "https://github.com/THENATHE/waybook/issues"
+    },
+    "license": "MIT",
+    "icon": "assets/waybook/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["com.thenathe.waybook.Waybook"],
+        "client": ["com.thenathe.waybook.client.WaybookClient"],
+        "modmenu": ["com.thenathe.waybook.client.ModMenuEntry"]
+    },
+    "mixins": ["waybook.mixins.json"],
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "fabric-api": ">=0.169.2",
+        "minecraft": ">=26.4 <26.5",
+        "java": ">=25"
+    }
+}

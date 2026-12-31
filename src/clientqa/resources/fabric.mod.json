@@ -1,0 +1,14 @@
+{
+    "schemaVersion": 1,
+    "id": "waybook_clientqa",
+    "version": "1",
+    "name": "Waybook client QA driver (development only)",
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "fabric-client-gametest": ["com.thenathe.waybook.qa.WaybookQa"]
+    },
+    "depends": {
+        "fabric-client-gametest-api-v1": "*"
+    }
+}

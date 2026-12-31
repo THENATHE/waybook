@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_atlas": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "waybook:atlas"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "waybook:quill"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_atlas"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "waybook:quill"
+    ]
+  }
+}
